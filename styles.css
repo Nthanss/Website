@@ -3,7 +3,28 @@ img {
 }
 body {
     text-align: center;
-    font-family: 'Arial';
+    font-family: 'Roboto', sans-serif;
+    font-optical-sizing: auto;
+     font-weight: 300;
+      font-style: normal;
+     font-variation-settings:
+    "wdth" 100;
     background: azure;
-    color: purple;
+    color: black;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', sans-serif;
+    font-optical-sizing: auto;
+     font-weight: 300;
+      font-style: normal;
+     font-variation-settings:
+    "wdth" 100;
+}
+
+a:hover {
+    color: pink; 
+}
+
+#redirect {
+    font-weight: 500;
 }
